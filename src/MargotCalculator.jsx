@@ -161,7 +161,7 @@ export default function MargotCalculator() {
   const [concessionPct, setConcessionPct] = useState(20.7);
   const [foodCostPct, setFoodCostPct] = useState(14);
   const [packagingPct, setPackagingPct] = useState(2.5);
-  const [employees, setEmployees] = useState(1);
+  const [employees, setEmployees] = useState(2);
   const [costPerEmployee, setCostPerEmployee] = useState(40000);
 
   const [parking, setParking] = useState(6000);
