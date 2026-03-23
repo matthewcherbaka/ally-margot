@@ -161,8 +161,8 @@ export default function MargotCalculator() {
   const [concessionPct, setConcessionPct] = useState(20.7);
   const [foodCostPct, setFoodCostPct] = useState(14);
   const [packagingPct, setPackagingPct] = useState(2.5);
-  const [employees, setEmployees] = useState(2);
-  const [costPerEmployee, setCostPerEmployee] = useState(23500);
+  const [employees, setEmployees] = useState(1);
+  const [costPerEmployee, setCostPerEmployee] = useState(40000);
 
   const [parking, setParking] = useState(6000);
   const [insurance, setInsurance] = useState(3000);
@@ -370,7 +370,7 @@ export default function MargotCalculator() {
               </div>
               <div style={{ flex: "1 1 120px" }}>
                 <div style={{ fontSize: 12, color: "#86868b", marginBottom: 2 }}>Avg cost/employee: <strong>{fmt(costPerEmployee)}</strong></div>
-                <Slider value={costPerEmployee} min={18000} max={35000} step={500} onChange={(val) => { setCostPerEmployee(val); setActivePreset(null); }} color="#E8A0BF" />
+                <Slider value={costPerEmployee} min={18000} max={100000} step={1000} onChange={(val) => { setCostPerEmployee(val); setActivePreset(null); }} color="#E8A0BF" />
               </div>
             </div>
             <div style={{ fontSize: 12, color: "#aeaeb2", marginTop: 6 }}>{employees} employee{employees > 1 ? "s" : ""} × {fmt(costPerEmployee)} = {fmt(employees * costPerEmployee)} — Full-time staff at 40hrs/week</div>
